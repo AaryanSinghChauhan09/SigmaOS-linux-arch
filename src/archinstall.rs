@@ -74,7 +74,7 @@ impl Default for ArchinstallProfile {
 }
 
 impl ArchinstallProfile {
-    /// Generate standard Btrfs subvolumes layout per Arch & Omarchy best practices
+    /// Generate standard Btrfs subvolumes layout per Arch & SigmaOS best practices
     pub fn standard_btrfs_subvolumes(&self) -> Vec<SubvolumeConfig> {
         vec![
             SubvolumeConfig {
