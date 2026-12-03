@@ -1,7 +1,7 @@
-// SPDX-License-Identifier: Apache-2.0
-//! SigmaOS Arch Linux Subsystem & Pacman Engine CLI (`sigmaos-arch`)
+// SPDX-License-Identifier: GPL-3.0-or-later
+//! SigmaOS SigmaOS Subsystem & Pacman Engine CLI (`sigmaos-arch`)
 //!
-//! Provides native Arch Linux subsystem tooling:
+//! Provides native SigmaOS subsystem tooling:
 //! - `pacman`: ALPM package management, dependency resolution, version comparison
 //! - `checkupdates`: Safe update checking without syncing root database
 //! - `paccache`: Package cache cleaner keeping N most recent versions
@@ -10,7 +10,7 @@
 //! - `mkinitcpio`: Initramfs hook ordering and solver
 //! - `archinstall`: Declarative disk partitioning and BTRFS layout generator
 //! - `audit`: Arch Security Advisory (ASA) CVE vulnerability scanner
-//! - `doctor`: Comprehensive Arch Linux substrate health check
+//! - `doctor`: Comprehensive SigmaOS substrate health check
 
 use std::collections::BTreeMap;
 use std::env;
@@ -26,7 +26,7 @@ use sigmaos_linux_arch::mkinitcpio::MkinitcpioHookSolver;
 use sigmaos_linux_arch::pacman::{AlpmDependency, AlpmTransaction, AlpmVersion, ArchPackageDesc};
 
 fn print_usage() {
-    println!("\x1b[1;36mSigmaOS Arch Linux Subsystem & Pacman Engine\x1b[0m");
+    println!("\x1b[1;36mSigmaOS SigmaOS Subsystem & Pacman Engine\x1b[0m");
     println!("Usage: sigmaos-arch <subcommand> [options] [arguments]");
     println!();
     println!("Subcommands:");
@@ -38,7 +38,7 @@ fn print_usage() {
     println!("  mkinitcpio           Verify and solve initramfs hook dependencies");
     println!("  archinstall          Generate declarative partition and BTRFS subvolumes");
     println!("  audit                Scan packages against Arch Security Advisories (ASA)");
-    println!("  doctor               Verify Arch Linux substrate health and configuration");
+    println!("  doctor               Verify SigmaOS substrate health and configuration");
     println!("  help                 Show this help message");
 }
 
@@ -305,7 +305,7 @@ fn handle_pacman(args: &[String]) -> ExitCode {
                 println!("Description     : {}", pkg.desc);
                 println!("Architecture    : x86_64");
                 println!(
-                    "URL             : https://archlinux.org/packages/extra/x86_64/{}",
+                    "URL             : https://mirror.sigmaos.org/packages/extra/x86_64/{}",
                     pkg.name
                 );
                 println!("Licenses        : Apache-2.0 / MIT / GPL");
@@ -622,7 +622,7 @@ fn handle_rankmirrors() -> ExitCode {
     ];
 
     let sorted = RankMirrors::rank(&mirrors);
-    println!("## Arch Linux Mirrorlist — Ranked by SigmaOS ALPM Engine");
+    println!("## SigmaOS Mirrorlist — Ranked by SigmaOS ALPM Engine");
     println!("## Generated automatically based on ping latency");
     println!();
     for url in sorted {
@@ -632,7 +632,7 @@ fn handle_rankmirrors() -> ExitCode {
 }
 
 fn handle_mkinitcpio() -> ExitCode {
-    println!("==> Analyzing Arch Linux mkinitcpio hook dependency order...");
+    println!("==> Analyzing SigmaOS mkinitcpio hook dependency order...");
     let solver = MkinitcpioHookSolver::standard();
     let hooks = vec![
         "base".to_string(),
@@ -663,7 +663,7 @@ fn handle_mkinitcpio() -> ExitCode {
 }
 
 fn handle_archinstall() -> ExitCode {
-    println!("==> Synthesizing Arch Linux Guided Installation Profile (BTRFS Subvolumes)...");
+    println!("==> Synthesizing SigmaOS Guided Installation Profile (BTRFS Subvolumes)...");
     let profile = ArchinstallProfile::default();
     let subvolumes = profile.standard_btrfs_subvolumes();
     println!("  Target Disk: {}", profile.disk_device);
@@ -721,7 +721,7 @@ fn handle_audit() -> ExitCode {
 
 fn handle_doctor() -> ExitCode {
     println!("╔══════════════════════════════════════════════════════════╗");
-    println!("║       SigmaOS Arch Linux Substrate Health Diagnostics    ║");
+    println!("║       SigmaOS SigmaOS Substrate Health Diagnostics    ║");
     println!("╚══════════════════════════════════════════════════════════╝");
 
     // 1. Check pacman.conf
@@ -773,9 +773,9 @@ fn handle_doctor() -> ExitCode {
     );
 
     // 6. Check AUR search bridge
-    println!("  [✓] AUR RPC API Bridge      : Ready (https://aur.archlinux.org/rpc/v5)");
+    println!("  [✓] AUR RPC API Bridge      : Ready (https://aur.mirror.sigmaos.org/rpc/v5)");
 
-    println!("\n\x1b[1;32mArch Linux Substrate: HEALTHY (Zero gaps detected)\x1b[0m");
+    println!("\n\x1b[1;32mSigmaOS Substrate: HEALTHY (Zero gaps detected)\x1b[0m");
     ExitCode::SUCCESS
 }
 

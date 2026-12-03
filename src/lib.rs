@@ -126,11 +126,11 @@ ParallelDownloads = 10
 HoldPkg = pacman glibc linux
 
 [core]
-Server = https://geo.mirror.pkg.archlinux.org/core/os/x86_64
+Server = https://geo.mirror.pkg.mirror.sigmaos.org/core/os/x86_64
 SigLevel = Required DatabaseOptional
 
 [extra]
-Server = https://geo.mirror.pkg.archlinux.org/extra/os/x86_64
+Server = https://geo.mirror.pkg.mirror.sigmaos.org/extra/os/x86_64
 "#;
 
         // Act
@@ -143,7 +143,7 @@ Server = https://geo.mirror.pkg.archlinux.org/extra/os/x86_64
         assert_eq!(parsed.repositories.len(), 2);
         assert_eq!(
             parsed.repositories.get("core").unwrap().servers[0],
-            "https://geo.mirror.pkg.archlinux.org/core/os/x86_64"
+            "https://geo.mirror.pkg.mirror.sigmaos.org/core/os/x86_64"
         );
     }
 
@@ -473,7 +473,7 @@ Server = https://geo.mirror.pkg.archlinux.org/extra/os/x86_64
     fn test_arch_mirror_sync_query() {
         // Arrange
         let mut sync =
-            ArchMirrorSync::new(vec!["https://geo.mirror.pkg.archlinux.org".to_string()]);
+            ArchMirrorSync::new(vec!["https://geo.mirror.pkg.mirror.sigmaos.org".to_string()]);
         let core_pkgs = vec![ArchPackageDesc {
             name: "linux".to_string(),
             version: "6.8.9.arch1-1".to_string(),

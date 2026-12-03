@@ -1,6 +1,6 @@
 # SigmaOS-linux-arch
 
-> **Arch Linux tooling suite** for SigmaOS — pacman, mkinitcpio, archinstall, AUR, namcap.
+> **SigmaOS tooling suite** for SigmaOS — pacman, mkinitcpio, archinstall, AUR, namcap.
 
 Part of the [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) ecosystem.
 
