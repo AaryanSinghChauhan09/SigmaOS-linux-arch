@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS Linux Arch Compatibility & Tooling Suite
 //! Direct inspiration: https://github.com/orgs/archlinux/repositories
 //!
