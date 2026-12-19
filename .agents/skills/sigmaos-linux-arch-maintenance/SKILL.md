@@ -1,6 +1,6 @@
 ---
 name: sigmaos-linux-arch-maintenance
-description: Maintain SigmaOS-linux-arch (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-linux-arch (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-linux-arch Maintenance & Parity Skill
