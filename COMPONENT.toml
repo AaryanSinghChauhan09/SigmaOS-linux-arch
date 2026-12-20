@@ -3,7 +3,7 @@ name = "SigmaOS-linux-arch"
 tier = 3
 stability = "stable"
 language = "rust"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Linux Arch compatibility and tooling suite: pacman/libalpm descriptors, mkinitcpio hooks, archinstall profiles, contrib utilities, audit, namcap"
 upstream = []
 
 [contract]
