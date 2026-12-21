@@ -1,10 +1,10 @@
 # SigmaOS-linux-arch
 
-No GitHub description is set; component scope remains unclassified
+Linux Arch compatibility and tooling suite: pacman/libalpm descriptors, mkinitcpio hooks, archinstall profiles, contrib utilities, audit, namcap
 
 ## Overview
 
-`SigmaOS-linux-arch` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-linux-arch` — Linux Arch compatibility and tooling suite: pacman/libalpm descriptors, mkinitcpio hooks, archinstall profiles, contrib utilities, audit, namcap. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

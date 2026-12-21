@@ -1,6 +1,6 @@
 # SigmaOS-linux-arch Component Wiki
 
-No GitHub description is set; component scope remains unclassified
+Linux Arch compatibility and tooling suite: pacman/libalpm descriptors, mkinitcpio hooks, archinstall profiles, contrib utilities, audit, namcap
 
 ## Component contract
 
