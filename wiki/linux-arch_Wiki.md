@@ -4,7 +4,7 @@ Linux Arch compatibility and tooling suite: pacman/libalpm descriptors, mkinitcp
 
 ## Component contract
 
-- **Provides:** arch-pacman-bridge, alpm-manifest-sync
+- **Provides:** `arch-pacman-bridge`, `alpm-manifest-sync`
 - **Maturity:** Production
 - **Language:** rust
 
