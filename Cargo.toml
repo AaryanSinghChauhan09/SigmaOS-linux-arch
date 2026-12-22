@@ -3,7 +3,7 @@ name = "sigmaos_linux_arch"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS compatibility layer, pacman bridging, and rolling-release integration"
+description = "Linux Arch compatibility and tooling suite: pacman/libalpm descriptors, mkinitcpio hooks, archinstall profiles, contrib utilities, audit, namcap"
 default-run = "sigmaos-arch"
 
 [lib]
