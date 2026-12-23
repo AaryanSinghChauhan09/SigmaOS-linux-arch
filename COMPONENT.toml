@@ -12,6 +12,6 @@ provides = ['arch-pacman-bridge', 'alpm-manifest-sync']
 depends_on = []
 
 [maturity]
-status = "Production"
+status = "Stable"
 test_evidence = "Unit tested (AAA pattern)"
 next_milestone = "Ecosystem integration"
