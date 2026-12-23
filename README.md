@@ -3,7 +3,7 @@
 - **Description:** Linux Arch compatibility and tooling suite: pacman/libalpm descriptors, mkinitcpio hooks, archinstall profiles, contrib utilities, audit, namcap
 - **Language:** rust · **Maturity:** Production
 - **Implementation:** Rust crate — 8 source file(s), ~2679 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `arch-pacman-bridge`, `alpm-manifest-sync`
 
 ## CLI
