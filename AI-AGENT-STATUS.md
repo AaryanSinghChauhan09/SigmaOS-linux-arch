@@ -9,9 +9,9 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Component:** SigmaOS-linux-arch
 - **Description:** Linux Arch compatibility and tooling suite: pacman/libalpm descriptors, mkinitcpio hooks, archinstall profiles, contrib utilities, audit, namcap
 - **Implementation:** Rust — 8 source file(s), ~2679 LOC + 1 shell script(s), ~78 LOC
-- **Language:** rust · **Maturity:** Production
+- **Language:** rust · **Maturity:** Stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** fix: define root before repo_of so check resolves deps under set -u (2026-12-22)
+- **Last commit:** chore(manifest): normalize maturity.status to canonical vocabulary (2026-12-23)
 - **Working tree:** clean
 
 ## Connection status
@@ -25,7 +25,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## What's next
 
-- **Declared maturity:** `Production`
+- **Declared maturity:** `Stable`
 - **Next milestone:** Ecosystem integration
 - **Test evidence:** Unit tested (AAA pattern)
 - Declared next milestone: Ecosystem integration
