@@ -67,7 +67,7 @@ Architectural and reliability patterns inspired by mature open-source components
 
 ## What's next
 
-- **Declared maturity:** `Production`
+- **Declared maturity:** `Stable`
 - **Next milestone:** Ecosystem integration
 - **Test evidence:** Unit tested (AAA pattern)
 - Declared next milestone: Ecosystem integration
